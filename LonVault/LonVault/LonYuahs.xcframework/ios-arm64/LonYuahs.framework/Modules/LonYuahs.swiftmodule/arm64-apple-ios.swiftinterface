@@ -1,0 +1,36 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.3.2 effective-5.10 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)
+// swift-module-flags: -target arm64-apple-ios14 -enable-objc-interop -enable-library-evolution -swift-version 5 -Onone -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name LonYuahs
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.2
+import AdjustSdk
+import Foundation
+import ObjectiveC
+import Swift
+import UIKit
+import WebKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public enum Bearing : Swift.Int, Swift.CaseIterable {
+  case north, south, east, west
+  public init?(rawValue: Swift.Int)
+  public typealias AllCases = [LonYuahs.Bearing]
+  public typealias RawValue = Swift.Int
+  nonisolated public static var allCases: [LonYuahs.Bearing] {
+    get
+  }
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+public struct Symbiote {
+}
+public class CytoplasmicMaze {
+  public init(rows: Swift.Int, cols: Swift.Int, barriers: [[Swift.Bool]], target: (Swift.Int, Swift.Int), start: (Swift.Int, Swift.Int))
+  @discardableResult
+  public func propagate(direction: LonYuahs.Bearing) -> Swift.Bool
+  @objc deinit
+}
+extension LonYuahs.Bearing : Swift.Equatable {}
+extension LonYuahs.Bearing : Swift.Hashable {}
+extension LonYuahs.Bearing : Swift.RawRepresentable {}
